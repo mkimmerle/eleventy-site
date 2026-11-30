@@ -4,12 +4,23 @@
   <subtitle>Here&#39;s the part where I say a whole bunch of stuff that doesn&#39;t mean anything.</subtitle>
   <link href="https://www.markkimmerle.com/feed.xml" rel="self"/>
   <link href="https://www.markkimmerle.com/"/>
-  <updated>2026-04-27T00:00:00Z</updated>
+  <updated>2026-09-30T00:00:00Z</updated>
   <id>https://www.markkimmerle.com/</id>
   <author>
     <name>Mark Kimmerle</name>
     <email>me@example.com</email>
   </author>
+  
+  <entry>
+    <title>This is a test - Mark Kimmerle&#39;s Blog - CT Web Design &amp; Development</title>
+    <link href="https://www.markkimmerle.com/blog/posts/2026/9/this-is-a-test/"/>
+    <updated>2026-09-30T00:00:00Z</updated>
+    <id>https://www.markkimmerle.com/blog/posts/2026/9/this-is-a-test/</id>
+    <content type="html">&lt;div class=&quot;u-b1&quot;&gt;
+&lt;p&gt;Just testing something here.&lt;/p&gt;
+&lt;/div&gt;
+</content>
+  </entry>
   
   <entry>
     <title>AI Didn’t Make Me A 10x Developer. It Showed Me How Bad I Was At Giving Instructions. - Mark Kimmerle&#39;s Blog - CT Web Design &amp; Development</title>
